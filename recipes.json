@@ -1,87 +1,21 @@
 [
   {
-    "id": "chocolate-peanut-butter-baked-oats",
-    "title": "Chocolate Peanut Butter Baked Oats",
+    "id": "baked-oats",
+    "title": "Baked Oats",
     "category": "Breakfast",
     "method": "Oven",
     "cuisine": "",
     "tags": [
       "Oats",
+      "Casein",
       "Chocolate",
-      "Peanut butter"
-    ],
-    "servings": 1,
-    "description": "Rich cocoa oats with a peanut butter topping.",
-    "ingredients": [
-      [
-        "Rolled oats",
-        50,
-        "g"
-      ],
-      [
-        "Casein protein powder",
-        30,
-        "g"
-      ],
-      [
-        "Baking powder",
-        2,
-        "g"
-      ],
-      [
-        "Nut butter",
-        15,
-        "g"
-      ],
-      [
-        "Greek yogurt",
-        50,
-        "g"
-      ],
-      [
-        "Sugar-free syrup",
-        25,
-        "g"
-      ],
-      [
-        "Water",
-        100,
-        "g"
-      ],
-      [
-        "Cocoa powder",
-        15,
-        "g"
-      ],
-      [
-        "PB powder (optional topping)",
-        16,
-        "g"
-      ]
-    ],
-    "steps": [
-      "Preheat the oven to 350°F (175°C).",
-      "Mix the oats, casein, baking powder, cocoa, nut butter, yogurt, syrup and water in an oven-safe bowl.",
-      "Bake until the center is set, checking from about 20 minutes onward.",
-      "If desired, mix the PB powder with a little water and spread over the baked oats."
-    ],
-    "notes": "Working version based on the usual baked-oats base. Adjust water to achieve a thick batter; baking temperature and timing are suggested starting points.",
-    "nutrition": null,
-    "accent": "cocoa"
-  },
-  {
-    "id": "berry-muffin-baked-oats",
-    "title": "Berry Muffin Baked Oats",
-    "category": "Breakfast",
-    "method": "Oven",
-    "cuisine": "",
-    "tags": [
-      "Oats",
+      "Peanut butter",
       "Berries",
-      "Vanilla"
+      "Vanilla",
+      "Cinnamon"
     ],
     "servings": 1,
-    "description": "Jammy berries, a hint of vanilla and a soft muffin-like center.",
+    "description": "The everyday baked oats base, with three favorite flavor variations.",
     "ingredients": [
       [
         "Rolled oats",
@@ -117,116 +51,123 @@
         "Water",
         60,
         "g"
-      ],
-      [
-        "Berry jelly",
-        15,
-        "g"
-      ],
-      [
-        "Berries",
-        40,
-        "g"
-      ],
-      [
-        "Vanilla extract",
-        null,
-        "a splash"
       ]
     ],
     "steps": [
       "Preheat the oven to 350°F (175°C).",
-      "Mix oats, casein, baking powder, nut butter, yogurt, syrup, water and vanilla in an oven-safe bowl.",
-      "Fold in the berries and swirl the jelly into the batter.",
-      "Bake until the center sets, checking from about 20 minutes onward."
+      "Mix the base ingredients in an oven-safe bowl.",
+      "Bake until the center is set, checking from about 20 minutes onward."
     ],
-    "notes": "Working version. Fresh or frozen berries should both work; frozen berries may increase baking time.",
+    "notes": "Use 20–30 g syrup (25 g is the default). Adjust water for a thick batter. Oven temperature and timing remain suggested starting points.",
     "nutrition": null,
-    "accent": "berry"
-  },
-  {
-    "id": "cinnamon-roll-baked-oats",
-    "title": "Cinnamon Roll Baked Oats",
-    "category": "Breakfast",
-    "method": "Oven",
-    "cuisine": "",
-    "tags": [
-      "Oats",
-      "Cinnamon",
-      "Vanilla"
-    ],
-    "servings": 1,
-    "description": "Warm cinnamon oats finished with a tangy yogurt icing.",
-    "ingredients": [
-      [
-        "Rolled oats",
-        50,
-        "g"
-      ],
-      [
-        "Casein protein powder",
-        30,
-        "g"
-      ],
-      [
-        "Baking powder",
-        2,
-        "g"
-      ],
-      [
-        "Nut butter",
-        15,
-        "g"
-      ],
-      [
-        "Greek yogurt (batter)",
-        50,
-        "g"
-      ],
-      [
-        "Sugar-free syrup (batter)",
-        25,
-        "g"
-      ],
-      [
-        "Water",
-        60,
-        "g"
-      ],
-      [
-        "Cinnamon (batter)",
-        5,
-        "g"
-      ],
-      [
-        "Vanilla extract",
-        null,
-        "a splash"
-      ],
-      [
-        "Greek yogurt (topping)",
-        30,
-        "g"
-      ],
-      [
-        "Cinnamon (topping)",
-        1,
-        "g"
-      ],
-      [
-        "Sugar-free syrup (topping)",
-        5,
-        "g"
-      ]
-    ],
-    "steps": [
-      "Preheat the oven to 350°F (175°C).",
-      "Mix the batter ingredients in an oven-safe bowl.",
-      "Bake until the center sets, checking from about 20 minutes onward.",
-      "Stir the topping ingredients together and spoon over the warm oats."
-    ],
-    "notes": "Working version; adjust syrup and water to taste and consistency. The oven setting and timing are suggested starting points.",
-    "nutrition": null,
-    "accent": "cinnamon"
+    "accent": "cinnamon",
+    "variations": [
+      {
+        "id": "chocolate-peanut-butter",
+        "title": "Chocolate Peanut Butter",
+        "aliases": [
+          "chocolate-peanut-butter-baked-oats"
+        ],
+        "overrides": {
+          "Water": 100
+        },
+        "additions": [
+          [
+            "Cocoa powder",
+            15,
+            "g"
+          ]
+        ],
+        "toppings": [
+          [
+            "PB powder (optional)",
+            16,
+            "g"
+          ]
+        ],
+        "steps": [
+          "Preheat the oven to 350°F (175°C).",
+          "Mix the oats, casein, baking powder, cocoa, nut butter, yogurt, syrup and water in an oven-safe bowl.",
+          "Bake until the center is set, checking from about 20 minutes onward.",
+          "If desired, mix the PB powder with a little water and spread over the baked oats."
+        ],
+        "notes": "Use 100 g water instead of 60 g to account for the cocoa. Mix the optional PB powder with a little water for the topping."
+      },
+      {
+        "id": "berry-muffin",
+        "title": "Berry Muffin",
+        "aliases": [
+          "berry-muffin-baked-oats"
+        ],
+        "additions": [
+          [
+            "Berry jelly",
+            15,
+            "g"
+          ],
+          [
+            "Berries",
+            40,
+            "g"
+          ],
+          [
+            "Vanilla extract",
+            null,
+            "a splash"
+          ]
+        ],
+        "toppings": [],
+        "steps": [
+          "Preheat the oven to 350°F (175°C).",
+          "Mix oats, casein, baking powder, nut butter, yogurt, syrup, water and vanilla in an oven-safe bowl.",
+          "Fold in the berries and swirl the jelly into the batter.",
+          "Bake until the center sets, checking from about 20 minutes onward."
+        ],
+        "notes": "Fresh or frozen berries both work; frozen berries may increase baking time."
+      },
+      {
+        "id": "cinnamon-roll",
+        "title": "Cinnamon Roll",
+        "aliases": [
+          "cinnamon-roll-baked-oats"
+        ],
+        "additions": [
+          [
+            "Cinnamon (batter)",
+            5,
+            "g"
+          ],
+          [
+            "Vanilla extract",
+            null,
+            "a splash"
+          ]
+        ],
+        "toppings": [
+          [
+            "Greek yogurt",
+            30,
+            "g"
+          ],
+          [
+            "Cinnamon",
+            1,
+            "g"
+          ],
+          [
+            "Sugar-free syrup",
+            5,
+            "g"
+          ]
+        ],
+        "steps": [
+          "Preheat the oven to 350°F (175°C).",
+          "Mix the batter ingredients in an oven-safe bowl.",
+          "Bake until the center sets, checking from about 20 minutes onward.",
+          "Stir the topping ingredients together and spoon over the warm oats."
+        ],
+        "notes": "Adjust syrup and water to taste and consistency."
+      }
+    ]
   }
 ]
