@@ -1,0 +1,103 @@
+/* General Equilibri-Yum — cookbook identity */
+@font-face{font-family:Fraunces;src:url('./fraunces-regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Fraunces;src:url('./fraunces-bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+:root{--forest:#23471b;--deep:#183913;--tomato:#b93c1d;--brass:#b6a06b;--ivory:#faf5eb;--canvas:#f5edde;--surface:#fffaf1;--border:#d9cbb1;--olive-muted:#5c6251;--heading:Fraunces,Georgia,'Times New Roman',serif}
+body.cookbook-page,body.cpv-page{background:var(--ivory);color:var(--forest);--ink:var(--forest);--muted:var(--olive-muted);--line:var(--border);--serif:var(--heading);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+a,button,input,select,summary{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
+.brand-emblem{display:block;position:relative;flex:0 0 48px;width:48px;height:38px;overflow:hidden;mix-blend-mode:darken}
+.brand-emblem img{position:absolute;max-width:none;width:96px;height:96px;left:-23px;top:-11px}
+em{font-style:normal;color:var(--tomato)}
+.cookbook-page{--paper:var(--ivory);--cream:var(--canvas);--accent:var(--tomato)}
+.cookbook-page header{background:var(--surface);border-bottom:1px solid var(--brass);padding-block:14px}
+.cookbook-page .brand{display:flex;align-items:center;gap:9px;font:700 19px/1.08 var(--heading);letter-spacing:-.035em;max-width:none}
+.cookbook-page .navlinks{gap:10px}
+.cookbook-page .tool-link{background:var(--forest);border-color:var(--forest);color:var(--surface);font-weight:650}
+.cookbook-page .tool-link:hover{background:var(--deep)}
+.cookbook-page .homebtn{background:transparent;border-color:var(--brass);font-weight:600}
+.cookbook-page .homebtn:hover{background:var(--canvas)}
+.cookbook-page .hero{background:#fdf6eb;color:var(--forest);padding:22px max(24px,calc((100vw - 1160px)/2));border-bottom:1px solid var(--brass)}
+.hero-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(26px,5vw,75px)}
+.hero-logo{max-width:500px;aspect-ratio:1.34;overflow:hidden;position:relative}
+.hero-logo img{width:100%;height:auto;display:block;position:absolute;top:-11%;left:0;mix-blend-mode:darken}
+.hero-copy{border-left:1px solid var(--brass);padding:24px 0 24px clamp(28px,5vw,64px)}
+.cookbook-page .hero h1{font:700 clamp(41px,5.5vw,76px)/.99 var(--heading);letter-spacing:-.06em;margin:0 0 17px}
+.cookbook-page .hero p:last-child{font-size:17px;line-height:1.65;color:var(--olive-muted);max-width:360px}
+.cookbook-page main{padding-top:28px}
+.cookbook-page .controls{gap:10px;margin-bottom:28px}
+.cookbook-page .controls select,.cookbook-page .search,.cookbook-page .toggle{background:var(--surface);border-color:var(--border);border-radius:7px}
+.cookbook-page .toggle[aria-pressed=true]{background:var(--forest);color:white}
+.cookbook-page .search:focus-within{outline:2px solid var(--tomato)}
+.cookbook-page .sectionline{border-bottom:1px solid var(--brass);padding-bottom:11px;margin-bottom:20px}
+.cookbook-page .sectionline h2{font:700 28px/1.2 var(--heading);letter-spacing:-.035em}
+.cookbook-page .grid{gap:16px}
+.cookbook-page .card{border-radius:9px;background:var(--surface);border-color:var(--border);box-shadow:0 3px 0 #d9cbb128;min-height:226px}
+.cookbook-page .card:hover{box-shadow:0 8px 24px #23471b17;border-color:var(--brass)}
+.cookbook-page .swatch{height:auto;min-height:52px;padding:13px 58px 10px 19px;background:#f0e5d1;color:var(--forest);border-top:4px solid var(--brass);align-items:center;border-bottom:1px solid var(--border)}
+.cookbook-page .swatch.cocoa{background:#eaded0;border-top-color:#76503c;color:#65412e}
+.cookbook-page .swatch.berry{background:#f5e1d7;border-top-color:var(--tomato);color:#96381f}
+.cookbook-page .swatch.cinnamon{background:#f6e5cf;border-top-color:#bb8342;color:#7c4a20}
+.cookbook-page .swatch.sage{background:#e6ebd9;border-top-color:var(--forest);color:var(--forest)}
+.cookbook-page .category{font-size:11px;letter-spacing:.12em;color:inherit}
+.cookbook-page .fav{top:10px;right:12px;width:35px;height:35px;border-color:var(--border);background:var(--ivory);color:var(--forest)}
+.cookbook-page .fav[aria-pressed=true]{color:var(--tomato)}
+.cookbook-page .cardbody{padding:20px 19px}
+.cookbook-page .card h3{font:700 clamp(22px,2.2vw,29px)/1.13 var(--heading);letter-spacing:-.035em}
+.cookbook-page .card h3 a:hover{color:var(--tomato);text-decoration:none}
+.cookbook-page .card p{font-size:14px;line-height:1.6}
+.cookbook-page .meta{color:var(--olive-muted);border-color:var(--border)}
+.cookbook-page .back{color:var(--forest);font-weight:650}
+.cookbook-page .detailhead{border-bottom:2px solid var(--brass);padding-top:14px}
+.cookbook-page .detailhead .category{color:var(--tomato)}
+.cookbook-page .detailhead h1{font-weight:700;letter-spacing:-.05em;max-width:930px}
+.cookbook-page .actionbar button,.cookbook-page .stepper button,.cookbook-page .variation-list button{background:var(--surface);border-color:var(--brass);border-radius:6px}
+.cookbook-page .actionbar button:hover,.cookbook-page .stepper button:hover,.cookbook-page .variation-list button:hover{border-color:var(--tomato)}
+.cookbook-page .actionbar button[aria-pressed=true]{color:var(--tomato)}
+.cookbook-page .variations{border-color:var(--border);border-left:4px solid var(--brass);border-radius:8px;background:var(--surface)}
+.cookbook-page .variations h2,.cookbook-page .detailgrid h2{font-weight:700;letter-spacing:-.035em}
+.cookbook-page .variation-list button[aria-pressed=true]{background:var(--forest);color:var(--surface);border-color:var(--forest)}
+.cookbook-page .variation-select{border-color:var(--brass);background:var(--ivory)}
+.cookbook-page .detailgrid>div{min-width:0}
+.cookbook-page .ingredients-group{color:var(--tomato)}
+.cookbook-page .ingredient input{accent-color:var(--forest)}
+.cookbook-page .instructions li:before{background:var(--forest);color:var(--surface);border:0;font:700 17px var(--heading)}
+.cookbook-page .note,.cookbook-page .nutrition{background:var(--canvas);border:1px solid var(--border);border-radius:8px}
+.cookbook-page .note h3,.cookbook-page .nutrition h3{font:700 21px var(--heading);letter-spacing:-.02em}
+.cookbook-page .nutrition dd{font-weight:650;font-variant-numeric:tabular-nums}
+.cookbook-page footer{color:var(--forest);border-top-color:var(--brass);font-family:var(--heading);background:var(--canvas)}
+/* The builder shares the cookbook's palette and type, but keeps its compact dashboard. */
+.cpv-page{--bg:var(--ivory);--paper:var(--surface);--accent:var(--forest);--accent2:#e5ebd7;--gold:var(--brass);--shadow:0 3px 10px #23471b08}
+.cpv-page .cookbook-return{display:inline-block;margin:0 0 15px;color:var(--forest);font:700 15px var(--heading);text-decoration:none}
+.cpv-page .cookbook-return:hover{text-decoration:underline}
+.cpv-page h1,.cpv-page h2,.cpv-page h3{font-family:var(--heading);font-weight:700;letter-spacing:-.035em}
+.cpv-page h1{font-size:clamp(25px,3.5vw,36px)}
+.cpv-page h2{font-size:23px}
+.cpv-page h3{font-size:16px}
+.cpv-page header{padding-bottom:15px;margin-bottom:7px;border-bottom:1px solid var(--brass)}
+.cpv-page .brand{gap:11px}
+.cpv-page button,.cpv-page input,.cpv-page select{border-color:var(--border);border-radius:6px;background:var(--surface)}
+.cpv-page button:hover{border-color:var(--tomato)}
+.cpv-page button.primary{background:var(--forest);color:var(--surface);border-color:var(--forest)}
+.cpv-page button.primary:hover{background:var(--deep)}
+.cpv-page button.ghost{background:transparent}
+.cpv-page nav{border-bottom-color:var(--brass)}
+.cpv-page nav button{border:0;background:transparent;border-radius:0}
+.cpv-page nav button.active{color:var(--tomato);box-shadow:inset 0 -3px var(--tomato);background:var(--canvas)}
+.cpv-page section,.cpv-page .panel{border-color:var(--border);background:var(--surface);border-radius:9px}
+.cpv-page .hero{background:var(--forest);color:var(--surface);border:1px solid var(--forest)}
+.cpv-page .hero-top h2{font:700 19px var(--heading);color:var(--surface)}
+.cpv-page .hero .muted,.cpv-page .hero small,.cpv-page .hero strong span,.cpv-page .hero label,.cpv-page .hero summary{color:#eee5cf}
+.cpv-page .stat{background:#ffffff0c;border-color:#d5c79755;border-radius:7px}
+.cpv-page .hero .bar i{background:#d9c48c}
+.cpv-page .seg,.cpv-page .bar{background:var(--canvas)}
+.cpv-page .seg button{background:transparent}
+.cpv-page .seg button.active{background:var(--surface)}
+.cpv-page .badge,.cpv-page .status{background:#e6ebd9;color:var(--forest)}
+.cpv-page .suggestion,.cpv-page .finish-sub{background:var(--ivory);border-color:var(--border);border-radius:7px}
+.cpv-page .ingredient-row{border-color:var(--border)}
+.cpv-page .danger{color:var(--tomato)}
+.cpv-page .split,.cpv-page .move{background:none}
+.cpv-page .footer{color:var(--olive-muted)}
+@media(max-width:760px){.hero-inner{gap:18px}.hero-copy{padding-left:24px}.cookbook-page .hero h1{font-size:clamp(32px,5.5vw,47px)}.cookbook-page .hero p:last-child{font-size:15px}.cookbook-page .card h3{font-size:25px}}
+@media(max-width:510px){.cookbook-page header{padding:10px 14px;gap:8px}.cookbook-page .brand{font-size:16px;gap:2px;max-width:160px}.cookbook-page .brand-emblem{display:none}.cookbook-page .navlinks{gap:5px}.cookbook-page .tool-link,.cookbook-page .homebtn{font-size:11px;padding:7px 8px}.cookbook-page .hero{padding:8px 18px 22px}.hero-inner{grid-template-columns:1fr;gap:3px;text-align:center}.hero-logo{width:min(100%,340px);margin:0 auto}.hero-copy{border-left:0;border-top:1px solid var(--brass);padding:15px 0 0}.cookbook-page .hero h1{font-size:30px;letter-spacing:-.04em;margin-bottom:5px}.hero-copy br{display:none}.cookbook-page .hero p:last-child{margin:0 auto;max-width:300px;font-size:14px}.cookbook-page main{padding-top:20px}.cookbook-page .controls{margin-bottom:20px}.cookbook-page .card{min-height:0}.cookbook-page .card h3{font-size:25px}.cpv-page h1{font-size:26px}}
+@media print{body.cookbook-page{color:#000;background:#fff}.cookbook-page .detailhead{border-color:#aaa}.cookbook-page .variations,.cookbook-page .note,.cookbook-page .nutrition{background:#fff;border-color:#ccc}.cookbook-page .instructions li:before{background:#fff;color:#000;border:1px solid #ccc}.cookbook-page .ingredient{border-color:#ccc}}
