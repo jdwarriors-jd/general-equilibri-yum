@@ -3344,5 +3344,116 @@
       "Sugar": "1.6 g"
     },
     "accent": "sage"
+  },
+  {
+    "id": "chicken-diavolo-orzo",
+    "title": "Chicken Diavolo Orzo",
+    "category": "Dinner",
+    "method": "Instant Pot",
+    "tags": [
+      "Chicken thighs",
+      "Orzo",
+      "Peppers",
+      "Italian-inspired",
+      "One pot",
+      "Pressure cooker"
+    ],
+    "servings": 4,
+    "description": "A spicy, tomato-rich chicken and orzo dinner with three bell peppers, roasted red peppers and tangy banana peppers.",
+    "ingredients": [
+      [
+        "Boneless skinless chicken thighs",
+        454,
+        "g"
+      ],
+      [
+        "Dry orzo",
+        225,
+        "g"
+      ],
+      [
+        "Bell peppers, sliced",
+        450,
+        "g (3 peppers)"
+      ],
+      [
+        "Jarred roasted red peppers, drained and chopped",
+        240,
+        "g"
+      ],
+      [
+        "Garlic, minced",
+        24,
+        "g"
+      ],
+      [
+        "Shallot, chopped",
+        40,
+        "g"
+      ],
+      [
+        "Tomato paste",
+        85,
+        "g"
+      ],
+      [
+        "Sun-dried tomatoes, chopped",
+        40,
+        "g"
+      ],
+      [
+        "Banana peppers, drained and chopped",
+        50,
+        "g"
+      ],
+      [
+        "Olive oil",
+        14,
+        "g"
+      ],
+      [
+        "Chicken broth",
+        360,
+        "ml, plus more as needed"
+      ],
+      [
+        "Dried oregano",
+        null,
+        "to taste"
+      ],
+      [
+        "Crushed red pepper flakes",
+        null,
+        "to taste"
+      ],
+      [
+        "Salt and black pepper",
+        null,
+        "to taste"
+      ],
+      [
+        "Fresh basil and parsley",
+        null,
+        "to finish"
+      ]
+    ],
+    "steps": [
+      "Pour the chicken broth and olive oil into the Instant Pot. Add the chicken thighs, sliced bell peppers, roasted red peppers, garlic, shallot, sun-dried tomatoes, banana peppers, oregano, crushed red pepper flakes, salt and black pepper.",
+      "Spoon the tomato paste over the top without stirring. Leave the orzo out for now.",
+      "Seal the lid and pressure cook on High for 12 minutes. Allow a natural pressure release for 10 minutes, then carefully release the remaining pressure.",
+      "Remove the chicken and shred or chop it. Switch the Instant Pot to Sauté and stir the tomato paste into the sauce.",
+      "Aim for approximately 500–600 ml of available cooking liquid before adding the orzo. Add broth or water if needed, in 60 ml increments.",
+      "Stir in the dry orzo and simmer on Sauté for 9–12 minutes, stirring frequently to prevent sticking. Add a little extra broth if the mixture gets too thick before the orzo is tender.",
+      "Return all the shredded chicken to the pot, stir, adjust seasoning and turn off the heat. Rest for 5 minutes, then finish with fresh basil and parsley."
+    ],
+    "notes": "One recipe makes 4 dinner servings using 454 g (1 lb) chicken thighs. No cream is needed. The broth needed for the orzo varies with the liquid released by the peppers and chicken. Season the red pepper flakes to your preferred heat. Divide the finished dish into 4 equal portions.",
+    "nutrition": {
+      "Calories": "~520 kcal",
+      "Protein": "~32 g",
+      "Carbohydrates": "~62 g",
+      "Fat": "~14 g",
+      "Fiber": "~6.5 g"
+    },
+    "accent": "berry"
   }
 ]
