@@ -169,5 +169,890 @@
         "notes": "Adjust syrup and water to taste and consistency."
       }
     ]
+  },
+  {
+    "id": "baked-protein-pancake-bowl",
+    "title": "Baked Protein Pancake Bowl",
+    "category": "Breakfast",
+    "method": "Oven",
+    "tags": [
+      "Pancakes",
+      "Protein",
+      "Kodiak",
+      "Meal prep"
+    ],
+    "servings": 1,
+    "description": "A baked protein pancake bowl with peanut butter and syrup, designed for make-ahead breakfasts.",
+    "ingredients": [
+      [
+        "Kodiak protein pancake mix",
+        70,
+        "g"
+      ],
+      [
+        "Quest whey/casein protein powder",
+        10,
+        "g"
+      ],
+      [
+        "Inulin",
+        5,
+        "g"
+      ],
+      [
+        "Nonfat Greek yogurt",
+        50,
+        "g"
+      ],
+      [
+        "Large egg",
+        1,
+        ""
+      ],
+      [
+        "Fairlife skim milk",
+        [
+          100,
+          115
+        ],
+        "g"
+      ],
+      [
+        "Baking powder",
+        0.5,
+        "tsp"
+      ],
+      [
+        "Vanilla extract",
+        1,
+        "tsp"
+      ],
+      [
+        "Salt",
+        null,
+        "pinch"
+      ]
+    ],
+    "toppings": [
+      [
+        "Peanut butter",
+        16,
+        "g"
+      ],
+      [
+        "Sugar-free syrup",
+        null,
+        "to taste"
+      ]
+    ],
+    "steps": [
+      "Heat the oven to 350°F.",
+      "Whisk together the egg, Greek yogurt, 100 g milk, vanilla and salt.",
+      "Stir in the Kodiak mix, Quest protein powder, inulin and baking powder until just combined.",
+      "Let the batter sit for 2–3 minutes. Inulin and casein absorb liquid, so add milk in 5–10 g increments if needed. The batter should be thick but still slowly settle when spread.",
+      "Transfer to a greased, relatively wide oven-safe bowl or meal-prep container.",
+      "Bake for 30 minutes, until the center is just set.",
+      "Cool before covering and refrigerating.",
+      "Reheat in the microwave and top with peanut butter and sugar-free syrup."
+    ],
+    "notes": "The milk range allows for differences in batter thickness. Nutrition is the supplied approximate estimate; the fiber figure represents added fiber, not total fiber.",
+    "nutrition": {
+      "Calories": "~550 kcal",
+      "Protein": "44–46 g",
+      "Added fiber": "~5 g"
+    },
+    "accent": "cinnamon"
+  },
+  {
+    "id": "microwave-protein-pancake-bowl",
+    "title": "High-Protein Microwave Pancake Bowl",
+    "category": "Breakfast",
+    "method": "Microwave",
+    "tags": [
+      "Pancakes",
+      "Protein",
+      "PBfit",
+      "Bettergoods",
+      "Psyllium"
+    ],
+    "servings": 1,
+    "description": "A microwave protein pancake bowl topped with hydrated PBfit yogurt and creamy peanut butter.",
+    "ingredients": [
+      [
+        "Bettergoods buttermilk protein pancake mix",
+        70,
+        "g"
+      ],
+      [
+        "Quest casein/whey protein powder",
+        15,
+        "g"
+      ],
+      [
+        "Inulin powder",
+        10,
+        "g"
+      ],
+      [
+        "Psyllium husk",
+        3,
+        "g"
+      ],
+      [
+        "Water",
+        150,
+        "g"
+      ],
+      [
+        "Vanilla light Greek yogurt (batter)",
+        50,
+        "g"
+      ],
+      [
+        "Sugar-free syrup (batter)",
+        10,
+        "g"
+      ]
+    ],
+    "toppings": [
+      [
+        "Vanilla light Greek yogurt",
+        50,
+        "g"
+      ],
+      [
+        "PBfit powder",
+        16,
+        "g"
+      ],
+      [
+        "Kirkland organic creamy peanut butter",
+        27,
+        "g"
+      ],
+      [
+        "Extra sugar-free syrup (optional)",
+        null,
+        "to taste"
+      ]
+    ],
+    "steps": [
+      "Stir the PBfit into the topping yogurt until smooth and set aside to hydrate, which helps prevent chalkiness.",
+      "In a deep, 6-inch microwave-safe bowl, whisk the pancake mix, protein powder, inulin and psyllium husk. Distribute the psyllium evenly while dry to prevent rubbery gel pockets.",
+      "Add the water, batter yogurt and syrup. Whisk until just combined (about 20 strokes); lumps are fine. The batter should look thick and dense.",
+      "Rest uncovered for 3–4 minutes. The batter should be thick but pourable. If it has seized into a paste, stir in 10–15 g more water and rest another 60 seconds.",
+      "Microwave at 70% power for 90 seconds. The center will still appear wet.",
+      "Microwave at 70% power for another 90 seconds. The surface should be mostly set with a slightly tacky center.",
+      "Microwave at 70% power for 45 seconds.",
+      "Rest uncovered for 90 seconds to allow residual heat to finish setting the center.",
+      "Press the center gently. It should spring back slightly and feel set, not liquid underneath. If still raw, microwave at 70% power for 20–30 seconds and rest again, rather than using a long, high-power blast.",
+      "Spoon the PBfit-yogurt mixture on top, add the creamy peanut butter and drizzle with extra syrup if desired. Serve immediately; the bowl firms up as it cools."
+    ],
+    "notes": "Tested baseline: 6-inch deep bowl, approximately 1000 W microwave. An 8-inch shallower bowl may cook faster and more evenly; start by omitting the third pass and trimming the second to 60–75 seconds, checking for doneness. The protein blend, psyllium and yogurt provide moisture retention without an egg. For this recipe, 3 g psyllium is the tested texture ceiling; more can make it gluey. The supplied nutrition header estimates ~15 g fiber, while the ingredient-wise estimate sums to ~17 g (mix 3.5, psyllium 2.5, inulin 9, PB 1.5, PBfit 0.5); varies with product labels.",
+    "nutrition": {
+      "Calories": "574 kcal",
+      "Protein": "51 g",
+      "Carbohydrates": "69 g",
+      "Fat": "17 g",
+      "Fiber": "~15–17 g"
+    },
+    "accent": "cocoa"
+  },
+  {
+    "id": "protein-muffins",
+    "title": "Protein Muffins",
+    "category": "Breakfast",
+    "method": "Oven",
+    "tags": [
+      "Muffins",
+      "Oats",
+      "Applesauce",
+      "Baking"
+    ],
+    "servings": 1,
+    "yieldUnit": "batch",
+    "description": "A flexible applesauce muffin base with oats or flour and a whey-casein protein blend.",
+    "ingredients": [
+      [
+        "Oats or flour",
+        120,
+        "g"
+      ],
+      [
+        "Protein powder",
+        60,
+        "g"
+      ],
+      [
+        "Baking powder",
+        2,
+        "g"
+      ],
+      [
+        "Baking soda",
+        1,
+        "g"
+      ],
+      [
+        "Applesauce",
+        250,
+        "g"
+      ],
+      [
+        "Eggs",
+        2,
+        ""
+      ],
+      [
+        "Milk",
+        100,
+        "mL"
+      ],
+      [
+        "Brown sugar substitute",
+        30,
+        "g"
+      ]
+    ],
+    "steps": [
+      "Preheat the oven to 350°F and grease or line a muffin tin.",
+      "Combine oats or flour, protein powder, baking powder and baking soda.",
+      "Whisk the applesauce, eggs, milk and brown sugar substitute together.",
+      "Fold the dry ingredients into the wet mixture until combined. Divide evenly among the muffin cups.",
+      "Bake for about 17 minutes, until the centers are set and a toothpick comes out clean or with a few moist crumbs.",
+      "Let cool briefly in the pan, then transfer to a rack."
+    ],
+    "notes": "A blend of 50 g whey and 10 g casein worked well. Oats can be blended into flour for a smoother muffin. The original notes did not specify the number of muffins, so the ingredients are shown per whole batch; portion the batter into your preferred muffin size.",
+    "nutrition": null,
+    "accent": "cinnamon"
+  },
+  {
+    "id": "tuna-salad",
+    "title": "Tuna Salad",
+    "category": "Lunch",
+    "method": "No cook",
+    "tags": [
+      "Tuna",
+      "Salad",
+      "Greek yogurt",
+      "Cottage cheese",
+      "Sandwich",
+      "Pickles"
+    ],
+    "servings": 1,
+    "description": "A creamy mustard-and-yogurt tuna salad with chopped pickles and flexible add-ins.",
+    "ingredients": [
+      [
+        "Canned tuna, drained",
+        113,
+        "g"
+      ],
+      [
+        "Greek yogurt or cottage cheese",
+        40,
+        "g"
+      ],
+      [
+        "Mustard",
+        1,
+        "tbsp"
+      ],
+      [
+        "Garlic powder",
+        null,
+        "to taste"
+      ],
+      [
+        "Onion powder",
+        null,
+        "to taste"
+      ],
+      [
+        "Syrup or applesauce",
+        1,
+        "tbsp"
+      ],
+      [
+        "Chopped pickles",
+        null,
+        "to taste"
+      ]
+    ],
+    "optionalIngredients": [
+      [
+        "Capers",
+        null,
+        "to taste"
+      ],
+      [
+        "Pickled jalapeños",
+        null,
+        "to taste"
+      ],
+      [
+        "Chipotle peppers",
+        null,
+        "to taste"
+      ],
+      [
+        "Sesame oil",
+        null,
+        "to taste"
+      ],
+      [
+        "Pickled onions (topping)",
+        null,
+        "to taste"
+      ],
+      [
+        "Everything bagel seasoning (topping)",
+        null,
+        "to taste"
+      ],
+      [
+        "Cranberries",
+        null,
+        "to taste"
+      ]
+    ],
+    "steps": [
+      "Drain the tuna and flake it into a mixing bowl.",
+      "Stir in Greek yogurt or cottage cheese, mustard, garlic powder, onion powder and syrup or applesauce.",
+      "Fold in chopped pickles and any optional additions.",
+      "Taste and adjust seasoning, then serve as a sandwich, wrap, salad or bowl. Add pickled onions and bagel seasoning on top if desired."
+    ],
+    "notes": "Use either Greek yogurt or cottage cheese for the creamy base. Optional ingredients are intentionally unquantified, so use whichever combination suits the flavor profile.",
+    "nutrition": null,
+    "accent": "sage"
+  },
+  {
+    "id": "overnight-oats",
+    "title": "Overnight Oats",
+    "category": "Breakfast",
+    "method": "No cook",
+    "tags": [
+      "Oats",
+      "Cold breakfast",
+      "Meal prep",
+      "Greek yogurt",
+      "Casein",
+      "Fruit",
+      "Jelly",
+      "Cocoa",
+      "Coffee"
+    ],
+    "servings": 1,
+    "description": "Two household base recipes, with mix-and-match flavor additions and toppings.",
+    "ingredients": [
+      [
+        "Oats",
+        50,
+        "g"
+      ],
+      [
+        "Casein",
+        15,
+        "g"
+      ],
+      [
+        "Fiber powder",
+        10,
+        "g"
+      ],
+      [
+        "Nut butter",
+        15,
+        "g"
+      ],
+      [
+        "Greek yogurt",
+        150,
+        "g"
+      ],
+      [
+        "Sugar-free syrup",
+        25,
+        "g"
+      ],
+      [
+        "Water",
+        [
+          50,
+          60
+        ],
+        "g"
+      ]
+    ],
+    "bases": [
+      {
+        "id": "james",
+        "title": "James's base",
+        "ingredients": [
+          [
+            "Oats",
+            50,
+            "g"
+          ],
+          [
+            "Casein",
+            15,
+            "g"
+          ],
+          [
+            "Fiber powder",
+            10,
+            "g"
+          ],
+          [
+            "Nut butter",
+            15,
+            "g"
+          ],
+          [
+            "Greek yogurt",
+            150,
+            "g"
+          ],
+          [
+            "Sugar-free syrup",
+            25,
+            "g"
+          ],
+          [
+            "Water",
+            [
+              50,
+              60
+            ],
+            "g"
+          ]
+        ]
+      },
+      {
+        "id": "heather",
+        "title": "Heather's base",
+        "ingredients": [
+          [
+            "Oats",
+            40,
+            "g"
+          ],
+          [
+            "Protein powder",
+            10,
+            "g"
+          ],
+          [
+            "Salt",
+            null,
+            "pinch"
+          ],
+          [
+            "Water",
+            50,
+            "g"
+          ],
+          [
+            "Peanut butter",
+            15,
+            "g"
+          ],
+          [
+            "Greek yogurt",
+            120,
+            "g"
+          ],
+          [
+            "Syrup",
+            10,
+            "g"
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "Mix the oats, protein powder, any fiber powder, and other dry ingredients in a jar or container.",
+      "Stir in the yogurt, nut butter, syrup and water until evenly combined. Mix in flavor additions as desired, or reserve toppings for serving.",
+      "Cover and refrigerate overnight.",
+      "Stir before serving and adjust the texture with a little water if needed. Add toppings if desired."
+    ],
+    "notes": "Common additions: fruit, jelly, cocoa (add approximately 25 g water when using cocoa), or instant coffee. Heather’s original notes also include household measures: 40 g oats ≈ 1/3 cup, 10 g protein powder ≈ 0.75 tbsp, 15 g peanut butter ≈ 1 tbsp, 120 g yogurt ≈ a little above 1/2 cup, and 10 g syrup ≈ 1 tbsp. Use the grams as the primary measurements. Flavor notes are drawn from the recipe log; where amounts could be interpreted as a base replacement, the choice is noted.",
+    "nutrition": null,
+    "accent": "berry",
+    "variations": [
+      {
+        "id": "chocolate-peanut-butter",
+        "title": "Chocolate Peanut Butter",
+        "additions": [
+          [
+            "Cocoa powder",
+            15,
+            "g"
+          ]
+        ],
+        "toppings": [
+          [
+            "PB powder (optional)",
+            16,
+            "g"
+          ]
+        ],
+        "increments": {
+          "Water": 25
+        }
+      },
+      {
+        "id": "berry-cheesecake",
+        "title": "Berry Cheesecake",
+        "additions": [
+          [
+            "Sugar-free jelly",
+            [
+              15,
+              30
+            ],
+            "g"
+          ],
+          [
+            "Vanilla",
+            5,
+            "g"
+          ]
+        ],
+        "toppings": [
+          [
+            "PB powder (optional)",
+            16,
+            "g"
+          ],
+          [
+            "Chia seeds (optional)",
+            10,
+            "g"
+          ]
+        ]
+      },
+      {
+        "id": "pumpkin-pie",
+        "title": "Pumpkin Pie",
+        "additions": [
+          [
+            "Pumpkin",
+            100,
+            "g"
+          ],
+          [
+            "Pumpkin spice",
+            1,
+            "g"
+          ],
+          [
+            "Cinnamon",
+            2,
+            "g"
+          ]
+        ],
+        "overrides": {
+          "Water": 50
+        },
+        "notes": "Use at most 50 g water."
+      },
+      {
+        "id": "key-lime",
+        "title": "Key Lime",
+        "additions": [
+          [
+            "Lime juice",
+            30,
+            "g"
+          ]
+        ],
+        "replacements": {
+          "Nut butter": [
+            "Chia seeds",
+            15,
+            "g"
+          ],
+          "Peanut butter": [
+            "Chia seeds",
+            15,
+            "g"
+          ]
+        },
+        "notes": "Replace the base nut or peanut butter with chia seeds."
+      },
+      {
+        "id": "peanut-butter-latte",
+        "title": "Peanut Butter Latte",
+        "additions": [
+          [
+            "Instant coffee",
+            15,
+            "g"
+          ],
+          [
+            "PB powder",
+            16,
+            "g"
+          ]
+        ]
+      },
+      {
+        "id": "apple-pie",
+        "title": "Apple Pie",
+        "additions": [
+          [
+            "Applesauce",
+            100,
+            "g"
+          ]
+        ],
+        "overrides": {
+          "Water": 50
+        }
+      },
+      {
+        "id": "banana-bread",
+        "title": "Banana Bread",
+        "additions": [
+          [
+            "Banana",
+            1,
+            ""
+          ],
+          [
+            "Vanilla",
+            5,
+            "g"
+          ]
+        ],
+        "overrides": {
+          "Oats": 30,
+          "Sugar-free syrup": 15,
+          "Syrup": 15
+        },
+        "notes": "Interpreted the listed 30 g oats and 15 g syrup as replacements for the base quantities."
+      },
+      {
+        "id": "peanut-butter",
+        "title": "Peanut Butter",
+        "additions": [
+          [
+            "PB powder",
+            26,
+            "g"
+          ]
+        ],
+        "overrides": {
+          "Sugar-free syrup": 10,
+          "Syrup": 10
+        },
+        "optionalIngredients": [
+          [
+            "Cinnamon (optional)",
+            [
+              2,
+              3
+            ],
+            "g"
+          ]
+        ],
+        "notes": "Interpreted the 10 g syrup as the total syrup amount for this variation."
+      },
+      {
+        "id": "tiramisu",
+        "title": "Tiramisu",
+        "additions": [
+          [
+            "Coffee",
+            15,
+            "g"
+          ],
+          [
+            "Cocoa powder",
+            10,
+            "g"
+          ]
+        ],
+        "notes": "Coffee form was not specified in the original notes. Adjust water to consistency."
+      },
+      {
+        "id": "chocolate-scented-berry",
+        "title": "Chocolate Scented Berry",
+        "additions": [
+          [
+            "Sugar-free jelly",
+            30,
+            "g"
+          ],
+          [
+            "Vanilla",
+            [
+              2,
+              5
+            ],
+            "g"
+          ],
+          [
+            "Fruit",
+            null,
+            "a little"
+          ],
+          [
+            "Cocoa powder",
+            [
+              2,
+              3
+            ],
+            "g"
+          ]
+        ],
+        "replacements": {
+          "Nut butter": [
+            "Chocolate almond butter",
+            15,
+            "g"
+          ],
+          "Peanut butter": [
+            "Chocolate almond butter",
+            15,
+            "g"
+          ]
+        },
+        "notes": "Chocolate almond butter replaces the base nut or peanut butter."
+      },
+      {
+        "id": "oranges-and-cream",
+        "title": "Oranges and Cream",
+        "additions": [
+          [
+            "Mandarin oranges",
+            1,
+            "container"
+          ],
+          [
+            "Vanilla",
+            [
+              2,
+              5
+            ],
+            "g"
+          ]
+        ],
+        "replacements": {
+          "Water": [
+            "Water",
+            null,
+            "as needed only"
+          ]
+        },
+        "notes": "Use any nut butter or chocolate-orange flavor. Skip added water unless needed."
+      },
+      {
+        "id": "gingerbread",
+        "title": "Gingerbread",
+        "additions": [
+          [
+            "Cinnamon",
+            3,
+            "g"
+          ],
+          [
+            "Ginger",
+            1,
+            "g"
+          ],
+          [
+            "Vanilla",
+            null,
+            "splash"
+          ]
+        ]
+      },
+      {
+        "id": "thin-mint",
+        "title": "Thin Mint",
+        "additions": [
+          [
+            "Peppermint extract",
+            0.25,
+            "tsp"
+          ],
+          [
+            "Cocoa powder",
+            10,
+            "g"
+          ]
+        ],
+        "optionalIngredients": [
+          [
+            "Instant coffee (mocha variation)",
+            7,
+            "g"
+          ]
+        ]
+      },
+      {
+        "id": "pbj",
+        "title": "PB&J",
+        "additions": [
+          [
+            "PB powder",
+            [
+              16,
+              26
+            ],
+            "g"
+          ]
+        ],
+        "toppings": [
+          [
+            "Sugar-free jelly",
+            [
+              30,
+              50
+            ],
+            "g"
+          ]
+        ],
+        "notes": "Jelly can be layered on top or stirred in."
+      },
+      {
+        "id": "sugar-cookie",
+        "title": "Sugar Cookie",
+        "additions": [
+          [
+            "Cake batter",
+            null,
+            "splash"
+          ],
+          [
+            "Almond extract",
+            null,
+            "splash"
+          ]
+        ],
+        "optionalIngredients": [
+          [
+            "Sprinkles",
+            null,
+            "as desired"
+          ]
+        ],
+        "notes": "The original notes say cake batter; the type was not specified."
+      },
+      {
+        "id": "double-blueberry",
+        "title": "Double Blueberry",
+        "additions": [
+          [
+            "Blueberry powder",
+            null,
+            "amount TBD"
+          ]
+        ],
+        "notes": "Recorded in the August 7, 2026 recipe log; exact quantities and other additions not yet specified."
+      }
+    ]
   }
 ]
