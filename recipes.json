@@ -1054,5 +1054,2295 @@
         "notes": "Recorded in the August 7, 2026 recipe log; exact quantities and other additions not yet specified."
       }
     ]
+  },
+  {
+    "id": "alternate-overnight-oats",
+    "title": "Alternate Overnight Oats (Copycat)",
+    "category": "Breakfast",
+    "method": "No cook",
+    "tags": [
+      "Oats",
+      "Whey",
+      "Casein",
+      "Shaker",
+      "Copycat",
+      "Meal prep",
+      "Snack",
+      "Flavor packs"
+    ],
+    "servings": 1,
+    "description": "The shaker-style alternative to our usual yogurt-based overnight oats: five portion and liquid combinations, each with ten flavor packs.",
+    "ingredients": [
+      [
+        "Rolled oats (certified gluten-free)",
+        38,
+        "g"
+      ],
+      [
+        "Whey protein concentrate (unflavored)",
+        15,
+        "g"
+      ],
+      [
+        "Micellar casein (unflavored)",
+        3,
+        "g"
+      ],
+      [
+        "Chia seeds",
+        4,
+        "g"
+      ],
+      [
+        "Ground flaxseed",
+        3,
+        "g"
+      ],
+      [
+        "Pink salt",
+        0.25,
+        "g"
+      ],
+      [
+        "Splenda (granulated, from the bag)",
+        0.5,
+        "g"
+      ],
+      [
+        "Milk, any kind (added at mixing)",
+        240,
+        "g"
+      ]
+    ],
+    "bases": [
+      {
+        "id": "standard",
+        "title": "Standard",
+        "ingredients": [
+          [
+            "Rolled oats (certified gluten-free)",
+            38,
+            "g"
+          ],
+          [
+            "Whey protein concentrate (unflavored)",
+            15,
+            "g"
+          ],
+          [
+            "Micellar casein (unflavored)",
+            3,
+            "g"
+          ],
+          [
+            "Chia seeds",
+            4,
+            "g"
+          ],
+          [
+            "Ground flaxseed",
+            3,
+            "g"
+          ],
+          [
+            "Pink salt",
+            0.25,
+            "g"
+          ],
+          [
+            "Splenda (granulated, from the bag)",
+            0.5,
+            "g"
+          ],
+          [
+            "Milk, any kind (added at mixing)",
+            240,
+            "g"
+          ]
+        ],
+        "nutrition": {
+          "Calories": "252 kcal",
+          "Protein": "20.3 g",
+          "Carbohydrates": "30.3 g",
+          "Fat": "5.9 g",
+          "Fiber": "6.0 g",
+          "Sugar": "1.6 g"
+        },
+        "nutritionBasis": "Dry base or dry base + selected flavor pack; excludes the 240 g milk.",
+        "steps": [
+          "Pour 240 g milk into the shaker first. Stir any extracts from the flavor pack into the milk.",
+          "Add 63.75 g base and your selected flavor pack, if using one. Shake hard for 15 seconds.",
+          "Refrigerate at least 8 hours.",
+          "Shake again and eat cold. More or less milk sets the thickness."
+        ],
+        "notes": "Dry base: 63.75 g per jar; for 10 jars, mix 637.5 g total dry base in a container (set servings to 10 to see scaled ingredient weights). Add liquid separately to each jar. Base only, dry, before milk. With a flavor pack: 259–305 kcal. Mix only the dry ingredients when batching. Most kitchen scales can't read below 1 g, so batching keeps the small amounts accurate. The source uses 0.5 g granulated Splenda for the sweetness of 1 tsp sugar. Adjust a flavor pack by ±0.25 g after the first batch. Mostly whey matches the copycat. For a thicker shake, swap some whey for casein, gram for gram."
+      },
+      {
+        "id": "snack-water",
+        "title": "Snack · water",
+        "ingredients": [
+          [
+            "Rolled oats (certified gluten-free)",
+            30,
+            "g"
+          ],
+          [
+            "Whey protein concentrate (unflavored)",
+            12,
+            "g"
+          ],
+          [
+            "Micellar casein (unflavored)",
+            2.5,
+            "g"
+          ],
+          [
+            "Chia seeds",
+            3,
+            "g"
+          ],
+          [
+            "Ground flaxseed",
+            2.5,
+            "g"
+          ],
+          [
+            "Pink salt",
+            0.2,
+            "g"
+          ],
+          [
+            "Splenda (granulated, from the bag)",
+            0.4,
+            "g"
+          ],
+          [
+            "Water (or milk, which adds calories)",
+            160,
+            "g"
+          ]
+        ],
+        "nutrition": {
+          "Calories": "200 kcal",
+          "Protein": "16.3 g",
+          "Carbohydrates": "23.9 g",
+          "Fat": "4.7 g",
+          "Fiber": "4.7 g",
+          "Sugar": "1.3 g"
+        },
+        "nutritionBasis": "Includes the specified water; replacing water with milk changes the totals.",
+        "steps": [
+          "Pour 160 g water into the jar first. Stir any extracts from the flavor pack into the water.",
+          "Add 50.6 g base and your selected flavor pack, if using one. Shake hard for 15 seconds.",
+          "Refrigerate at least 8 hours.",
+          "Shake again and eat cold. More or less water sets the thickness."
+        ],
+        "notes": "Dry base: 50.6 g per jar; for 10 jars, mix 506 g total dry base in a container (set servings to 10 to see scaled ingredient weights). Add liquid separately to each jar. Base made with water, which adds nothing. With a flavor pack: 206–242 kcal. Mix only the dry ingredients when batching. Most kitchen scales can't read below 1 g, so batching keeps the small amounts accurate. The source uses 0.5 g granulated Splenda for the sweetness of 1 tsp sugar. Adjust a flavor pack by ±0.25 g after the first batch. Water makes it thinner than milk. For more body, add 5 g whole milk powder or 3–5 g more casein."
+      },
+      {
+        "id": "snack-milk",
+        "title": "Snack · skim milk",
+        "ingredients": [
+          [
+            "Rolled oats (certified gluten-free)",
+            24,
+            "g"
+          ],
+          [
+            "Whey protein concentrate (unflavored)",
+            9.5,
+            "g"
+          ],
+          [
+            "Micellar casein (unflavored)",
+            2,
+            "g"
+          ],
+          [
+            "Chia seeds",
+            2.5,
+            "g"
+          ],
+          [
+            "Ground flaxseed",
+            2,
+            "g"
+          ],
+          [
+            "Pink salt",
+            0.15,
+            "g"
+          ],
+          [
+            "Splenda (granulated, from the bag)",
+            0.3,
+            "g"
+          ],
+          [
+            "Skim milk (counted in every total)",
+            150,
+            "g"
+          ]
+        ],
+        "nutrition": {
+          "Calories": "211 kcal",
+          "Protein": "18.0 g",
+          "Carbohydrates": "26.6 g",
+          "Fat": "3.9 g",
+          "Fiber": "3.8 g",
+          "Sugar": "8.6 g"
+        },
+        "nutritionBasis": "Includes the specified skim milk.",
+        "steps": [
+          "Pour 150 g skim milk into the jar first. Stir any extracts from the flavor pack into the milk.",
+          "Add 40.45 g base and your selected flavor pack, if using one. Shake hard for 15 seconds.",
+          "Refrigerate at least 8 hours.",
+          "Shake again and eat cold. More or less milk sets the thickness."
+        ],
+        "notes": "Dry base: 40.45 g per jar; for 10 jars, mix 404.5 g total dry base in a container (set servings to 10 to see scaled ingredient weights). Add liquid separately to each jar. Base plus 150 g skim milk. With a flavor pack: 215–244 kcal, milk included. Mix only the dry ingredients when batching. Most kitchen scales can't read below 1 g, so batching keeps the small amounts accurate. The source uses 0.5 g granulated Splenda for the sweetness of 1 tsp sugar. Adjust a flavor pack by ±0.25 g after the first batch. Mostly whey matches the copycat. For a thicker shake, swap some whey for casein, gram for gram."
+      },
+      {
+        "id": "meal-water",
+        "title": "Meal · water",
+        "ingredients": [
+          [
+            "Rolled oats (certified gluten-free)",
+            68,
+            "g"
+          ],
+          [
+            "Whey protein concentrate (unflavored)",
+            27,
+            "g"
+          ],
+          [
+            "Micellar casein (unflavored)",
+            5,
+            "g"
+          ],
+          [
+            "Chia seeds",
+            7,
+            "g"
+          ],
+          [
+            "Ground flaxseed",
+            5,
+            "g"
+          ],
+          [
+            "Pink salt",
+            0.45,
+            "g"
+          ],
+          [
+            "Splenda (granulated, from the bag)",
+            0.9,
+            "g"
+          ],
+          [
+            "Water (or milk, which adds calories)",
+            360,
+            "g"
+          ]
+        ],
+        "nutrition": {
+          "Calories": "448 kcal",
+          "Protein": "36.1 g",
+          "Carbohydrates": "54.0 g",
+          "Fat": "10.4 g",
+          "Fiber": "10.6 g",
+          "Sugar": "2.8 g"
+        },
+        "nutritionBasis": "Includes the specified water; replacing water with milk changes the totals.",
+        "steps": [
+          "Pour 360 g water into the jar first. Stir any extracts from the flavor pack into the water.",
+          "Add 113.35 g base and your selected flavor pack, if using one. Shake hard for 15 seconds.",
+          "Refrigerate at least 8 hours.",
+          "Shake again and eat cold. More or less water sets the thickness."
+        ],
+        "notes": "Dry base: 113.35 g per jar; for 10 jars, mix 1133.5 g total dry base in a container (set servings to 10 to see scaled ingredient weights). Add liquid separately to each jar. Base made with water, which adds nothing. With a flavor pack: 460–544 kcal. Mix only the dry ingredients when batching. Most kitchen scales can't read below 1 g, so batching keeps the small amounts accurate. The source uses 0.5 g granulated Splenda for the sweetness of 1 tsp sugar. Adjust a flavor pack by ±0.25 g after the first batch. Water makes it thinner than milk. For more body, add 5 g whole milk powder or 3–5 g more casein."
+      },
+      {
+        "id": "meal-milk",
+        "title": "Meal · skim milk",
+        "ingredients": [
+          [
+            "Rolled oats (certified gluten-free)",
+            53,
+            "g"
+          ],
+          [
+            "Whey protein concentrate (unflavored)",
+            21,
+            "g"
+          ],
+          [
+            "Micellar casein (unflavored)",
+            4,
+            "g"
+          ],
+          [
+            "Chia seeds",
+            5.5,
+            "g"
+          ],
+          [
+            "Ground flaxseed",
+            4,
+            "g"
+          ],
+          [
+            "Pink salt",
+            0.35,
+            "g"
+          ],
+          [
+            "Splenda (granulated, from the bag)",
+            0.7,
+            "g"
+          ],
+          [
+            "Skim milk (counted in every total)",
+            330,
+            "g"
+          ]
+        ],
+        "nutrition": {
+          "Calories": "462 kcal",
+          "Protein": "39.3 g",
+          "Carbohydrates": "58.5 g",
+          "Fat": "8.4 g",
+          "Fiber": "8.3 g",
+          "Sugar": "19.0 g"
+        },
+        "nutritionBasis": "Includes the specified skim milk.",
+        "steps": [
+          "Pour 330 g skim milk into the jar first. Stir any extracts from the flavor pack into the milk.",
+          "Add 88.55 g base and your selected flavor pack, if using one. Shake hard for 15 seconds.",
+          "Refrigerate at least 8 hours.",
+          "Shake again and eat cold. More or less milk sets the thickness."
+        ],
+        "notes": "Dry base: 88.55 g per jar; for 10 jars, mix 885.5 g total dry base in a container (set servings to 10 to see scaled ingredient weights). Add liquid separately to each jar. Base plus 330 g skim milk. With a flavor pack: 472–537 kcal, milk included. Mix only the dry ingredients when batching. Most kitchen scales can't read below 1 g, so batching keeps the small amounts accurate. The source uses 0.5 g granulated Splenda for the sweetness of 1 tsp sugar. Adjust a flavor pack by ±0.25 g after the first batch. Mostly whey matches the copycat. For a thicker shake, swap some whey for casein, gram for gram."
+      }
+    ],
+    "variations": [
+      {
+        "id": "strawberries-and-cream",
+        "title": "Strawberries & Cream",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Freeze-dried strawberries, crushed",
+                8,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.3,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                1,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "283 kcal",
+              "Protein": "20.7 g",
+              "Carbohydrates": "37.0 g",
+              "Fat": "6.1 g",
+              "Fiber": "7.3 g",
+              "Sugar": "6.1 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Freeze-dried strawberries, crushed",
+                6.5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.25,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.8,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "225 kcal",
+              "Protein": "16.6 g",
+              "Carbohydrates": "29.4 g",
+              "Fat": "4.8 g",
+              "Fiber": "5.8 g",
+              "Sugar": "4.9 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Freeze-dried strawberries, crushed",
+                5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.2,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.6,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "230 kcal",
+              "Protein": "18.3 g",
+              "Carbohydrates": "30.8 g",
+              "Fat": "4.0 g",
+              "Fiber": "4.6 g",
+              "Sugar": "11.5 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Freeze-dried strawberries, crushed",
+                14.5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.55,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                1.8,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "503 kcal",
+              "Protein": "36.8 g",
+              "Carbohydrates": "66.2 g",
+              "Fat": "10.7 g",
+              "Fiber": "13.0 g",
+              "Sugar": "11.0 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Freeze-dried strawberries, crushed",
+                11,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.4,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                1.4,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "504 kcal",
+              "Protein": "39.9 g",
+              "Carbohydrates": "67.8 g",
+              "Fat": "8.6 g",
+              "Fiber": "10.1 g",
+              "Sugar": "25.2 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "green-apple-cinnamon",
+        "title": "Green Apple Cinnamon",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Freeze-dried green apple, crushed",
+                6,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                1.5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.25,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "278 kcal",
+              "Protein": "20.5 g",
+              "Carbohydrates": "37.0 g",
+              "Fat": "6.0 g",
+              "Fiber": "7.5 g",
+              "Sugar": "5.7 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Freeze-dried green apple, crushed",
+                4.8,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                1.2,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.2,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "221 kcal",
+              "Protein": "16.4 g",
+              "Carbohydrates": "29.3 g",
+              "Fat": "4.7 g",
+              "Fiber": "6.0 g",
+              "Sugar": "4.5 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Freeze-dried green apple, crushed",
+                3.7,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                0.95,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.15,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "227 kcal",
+              "Protein": "18.1 g",
+              "Carbohydrates": "30.7 g",
+              "Fat": "3.9 g",
+              "Fiber": "4.8 g",
+              "Sugar": "11.2 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Freeze-dried green apple, crushed",
+                11,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                2.7,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.45,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "495 kcal",
+              "Protein": "36.4 g",
+              "Carbohydrates": "66.3 g",
+              "Fat": "10.5 g",
+              "Fiber": "13.4 g",
+              "Sugar": "10.3 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Freeze-dried green apple, crushed",
+                8.5,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                2.1,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.35,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "499 kcal",
+              "Protein": "39.5 g",
+              "Carbohydrates": "68.0 g",
+              "Fat": "8.5 g",
+              "Fiber": "10.5 g",
+              "Sugar": "24.8 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "chocolate-pb-banana",
+        "title": "Chocolate PB Banana",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Freeze-dried banana, crushed",
+                6,
+                "g"
+              ],
+              [
+                "Peanut flour, unsweetened",
+                5,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                3,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.4,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "305 kcal",
+              "Protein": "23.7 g",
+              "Carbohydrates": "39.3 g",
+              "Fat": "7.0 g",
+              "Fiber": "8.5 g",
+              "Sugar": "4.9 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Freeze-dried banana, crushed",
+                4.8,
+                "g"
+              ],
+              [
+                "Peanut flour, unsweetened",
+                4,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                2.4,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.3,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "242 kcal",
+              "Protein": "18.9 g",
+              "Carbohydrates": "31.1 g",
+              "Fat": "5.6 g",
+              "Fiber": "6.7 g",
+              "Sugar": "3.9 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Freeze-dried banana, crushed",
+                3.7,
+                "g"
+              ],
+              [
+                "Peanut flour, unsweetened",
+                3.1,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                1.9,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.25,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "244 kcal",
+              "Protein": "20.1 g",
+              "Carbohydrates": "32.2 g",
+              "Fat": "4.6 g",
+              "Fiber": "5.4 g",
+              "Sugar": "10.7 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Freeze-dried banana, crushed",
+                11,
+                "g"
+              ],
+              [
+                "Peanut flour, unsweetened",
+                9,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                5.5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.7,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "544 kcal",
+              "Protein": "42.1 g",
+              "Carbohydrates": "70.5 g",
+              "Fat": "12.4 g",
+              "Fiber": "15.1 g",
+              "Sugar": "8.9 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Freeze-dried banana, crushed",
+                8.5,
+                "g"
+              ],
+              [
+                "Peanut flour, unsweetened",
+                7,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                4.2,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.55,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "537 kcal",
+              "Protein": "44.0 g",
+              "Carbohydrates": "71.3 g",
+              "Fat": "9.9 g",
+              "Fiber": "11.8 g",
+              "Sugar": "23.7 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "mocha-chip",
+        "title": "Mocha Chip",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Mini chocolate chips",
+                5,
+                "g"
+              ],
+              [
+                "Instant espresso (≈100 mg caffeine)",
+                2.5,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                2,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.35,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "292 kcal",
+              "Protein": "21.2 g",
+              "Carbohydrates": "36.9 g",
+              "Fat": "7.7 g",
+              "Fiber": "7.1 g",
+              "Sugar": "4.3 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Mini chocolate chips",
+                4,
+                "g"
+              ],
+              [
+                "Instant espresso (≈80 mg caffeine)",
+                2,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                1.6,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.3,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "232 kcal",
+              "Protein": "17.0 g",
+              "Carbohydrates": "29.2 g",
+              "Fat": "6.1 g",
+              "Fiber": "5.6 g",
+              "Sugar": "3.4 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Mini chocolate chips",
+                3.1,
+                "g"
+              ],
+              [
+                "Instant espresso (≈65 mg caffeine)",
+                1.6,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                1.2,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.2,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "236 kcal",
+              "Protein": "18.6 g",
+              "Carbohydrates": "30.7 g",
+              "Fat": "5.0 g",
+              "Fiber": "4.5 g",
+              "Sugar": "10.3 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Mini chocolate chips",
+                9,
+                "g"
+              ],
+              [
+                "Instant espresso (≈180 mg caffeine)",
+                4.5,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                3.6,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.65,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "520 kcal",
+              "Protein": "37.7 g",
+              "Carbohydrates": "65.9 g",
+              "Fat": "13.6 g",
+              "Fiber": "12.5 g",
+              "Sugar": "7.6 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Mini chocolate chips",
+                7,
+                "g"
+              ],
+              [
+                "Instant espresso (≈140 mg caffeine)",
+                3.5,
+                "g"
+              ],
+              [
+                "Cocoa powder",
+                2.8,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.5,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "518 kcal",
+              "Protein": "40.6 g",
+              "Carbohydrates": "67.7 g",
+              "Fat": "10.9 g",
+              "Fiber": "9.8 g",
+              "Sugar": "22.7 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "cookies-and-cream",
+        "title": "Cookies & Cream",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Chocolate wafer crumbs",
+                5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.55,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.3,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                1,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "281 kcal",
+              "Protein": "20.6 g",
+              "Carbohydrates": "34.5 g",
+              "Fat": "6.9 g",
+              "Fiber": "6.2 g",
+              "Sugar": "3.4 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Chocolate wafer crumbs",
+                4,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.45,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.25,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.8,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "223 kcal",
+              "Protein": "16.5 g",
+              "Carbohydrates": "27.3 g",
+              "Fat": "5.5 g",
+              "Fiber": "4.9 g",
+              "Sugar": "2.8 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Chocolate wafer crumbs",
+                3.1,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.35,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.2,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.6,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "229 kcal",
+              "Protein": "18.2 g",
+              "Carbohydrates": "29.2 g",
+              "Fat": "4.5 g",
+              "Fiber": "3.9 g",
+              "Sugar": "9.8 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Chocolate wafer crumbs",
+                9,
+                "g"
+              ],
+              [
+                "Splenda",
+                1,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.55,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                1.8,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "500 kcal",
+              "Protein": "36.6 g",
+              "Carbohydrates": "61.5 g",
+              "Fat": "12.2 g",
+              "Fiber": "10.9 g",
+              "Sugar": "6.2 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Chocolate wafer crumbs",
+                7,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.75,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.4,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                1.4,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "502 kcal",
+              "Protein": "39.7 g",
+              "Carbohydrates": "64.3 g",
+              "Fat": "9.8 g",
+              "Fiber": "8.5 g",
+              "Sugar": "21.6 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "tres-leches",
+        "title": "Tres Leches",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Whole milk powder (Nido)",
+                5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.9,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.3,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                1,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Cinnamon, optional",
+                0.2,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "284 kcal",
+              "Protein": "21.6 g",
+              "Carbohydrates": "33.4 g",
+              "Fat": "7.3 g",
+              "Fiber": "6.1 g",
+              "Sugar": "3.6 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Whole milk powder (Nido)",
+                4,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.7,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.25,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.8,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Cinnamon, optional",
+                0.15,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "226 kcal",
+              "Protein": "17.3 g",
+              "Carbohydrates": "26.4 g",
+              "Fat": "5.8 g",
+              "Fiber": "4.8 g",
+              "Sugar": "2.9 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Whole milk powder (Nido)",
+                3.1,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.55,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.2,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.6,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Cinnamon, optional",
+                0.1,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "231 kcal",
+              "Protein": "18.8 g",
+              "Carbohydrates": "28.5 g",
+              "Fat": "4.7 g",
+              "Fiber": "3.9 g",
+              "Sugar": "9.9 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Whole milk powder (Nido)",
+                9,
+                "g"
+              ],
+              [
+                "Splenda",
+                1.6,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.55,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                1.8,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Cinnamon, optional",
+                0.35,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "505 kcal",
+              "Protein": "38.5 g",
+              "Carbohydrates": "59.6 g",
+              "Fat": "12.8 g",
+              "Fiber": "10.8 g",
+              "Sugar": "6.5 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Whole milk powder (Nido)",
+                7,
+                "g"
+              ],
+              [
+                "Splenda",
+                1.2,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.4,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                1.4,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Cinnamon, optional",
+                0.3,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "507 kcal",
+              "Protein": "41.2 g",
+              "Carbohydrates": "62.8 g",
+              "Fat": "10.3 g",
+              "Fiber": "8.5 g",
+              "Sugar": "21.9 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "smores",
+        "title": "S’mores",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Dehydrated marshmallow bits",
+                4,
+                "g"
+              ],
+              [
+                "Dutch-process cocoa",
+                2.5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.45,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.25,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                0.2,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                1,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "278 kcal",
+              "Protein": "20.8 g",
+              "Carbohydrates": "36.1 g",
+              "Fat": "6.3 g",
+              "Fiber": "7.1 g",
+              "Sugar": "4.3 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Dehydrated marshmallow bits",
+                3.2,
+                "g"
+              ],
+              [
+                "Dutch-process cocoa",
+                2,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.35,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.2,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                0.15,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.8,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "221 kcal",
+              "Protein": "16.7 g",
+              "Carbohydrates": "28.6 g",
+              "Fat": "5.0 g",
+              "Fiber": "5.6 g",
+              "Sugar": "3.5 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Dehydrated marshmallow bits",
+                2.5,
+                "g"
+              ],
+              [
+                "Dutch-process cocoa",
+                1.6,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.3,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.15,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                0.1,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.6,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "227 kcal",
+              "Protein": "18.3 g",
+              "Carbohydrates": "30.3 g",
+              "Fat": "4.1 g",
+              "Fiber": "4.5 g",
+              "Sugar": "10.4 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Dehydrated marshmallow bits",
+                7,
+                "g"
+              ],
+              [
+                "Dutch-process cocoa",
+                4.5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.8,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.45,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                0.35,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                1.8,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "493 kcal",
+              "Protein": "37.0 g",
+              "Carbohydrates": "64.4 g",
+              "Fat": "11.0 g",
+              "Fiber": "12.5 g",
+              "Sugar": "7.7 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Dehydrated marshmallow bits",
+                5.5,
+                "g"
+              ],
+              [
+                "Dutch-process cocoa",
+                3.5,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.6,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.35,
+                "g"
+              ],
+              [
+                "Cinnamon",
+                0.3,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                1.4,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "498 kcal",
+              "Protein": "40.0 g",
+              "Carbohydrates": "66.6 g",
+              "Fat": "8.9 g",
+              "Fiber": "9.8 g",
+              "Sugar": "22.8 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "cinnamon-roll",
+        "title": "Cinnamon Roll",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Cinnamon",
+                1.5,
+                "g"
+              ],
+              [
+                "Splenda",
+                1,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.15,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.5,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.5,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "263 kcal",
+              "Protein": "20.4 g",
+              "Carbohydrates": "32.6 g",
+              "Fat": "5.9 g",
+              "Fiber": "6.8 g",
+              "Sugar": "1.7 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Cinnamon",
+                1.2,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.8,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.1,
+                "g"
+              ],
+              [
+                "Maple extract (in water)",
+                0.4,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.4,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "209 kcal",
+              "Protein": "16.3 g",
+              "Carbohydrates": "25.8 g",
+              "Fat": "4.7 g",
+              "Fiber": "5.4 g",
+              "Sugar": "1.4 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Cinnamon",
+                0.95,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.6,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.1,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.3,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.3,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "218 kcal",
+              "Protein": "18.0 g",
+              "Carbohydrates": "28.0 g",
+              "Fat": "3.9 g",
+              "Fiber": "4.3 g",
+              "Sugar": "8.7 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Cinnamon",
+                2.7,
+                "g"
+              ],
+              [
+                "Splenda",
+                1.8,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.25,
+                "g"
+              ],
+              [
+                "Maple extract (in water)",
+                0.9,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.9,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "467 kcal",
+              "Protein": "36.2 g",
+              "Carbohydrates": "58.2 g",
+              "Fat": "10.4 g",
+              "Fiber": "12.1 g",
+              "Sugar": "3.1 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Cinnamon",
+                2.1,
+                "g"
+              ],
+              [
+                "Splenda",
+                1.4,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.2,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.7,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.7,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [],
+            "nutrition": {
+              "Calories": "477 kcal",
+              "Protein": "39.4 g",
+              "Carbohydrates": "61.8 g",
+              "Fat": "8.4 g",
+              "Fiber": "9.5 g",
+              "Sugar": "19.2 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "french-toast",
+        "title": "French Toast",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Cinnamon",
+                1,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.95,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.35,
+                "g"
+              ],
+              [
+                "Nutmeg",
+                0.3,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.5,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.5,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Butter extract, optional (in milk)",
+                0.05,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "263 kcal",
+              "Protein": "20.4 g",
+              "Carbohydrates": "32.3 g",
+              "Fat": "6.0 g",
+              "Fiber": "6.6 g",
+              "Sugar": "1.7 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Cinnamon",
+                0.8,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.75,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.3,
+                "g"
+              ],
+              [
+                "Nutmeg",
+                0.25,
+                "g"
+              ],
+              [
+                "Maple extract (in water)",
+                0.4,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.4,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Butter extract, optional (in water)",
+                0.05,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "209 kcal",
+              "Protein": "16.3 g",
+              "Carbohydrates": "25.5 g",
+              "Fat": "4.8 g",
+              "Fiber": "5.2 g",
+              "Sugar": "1.4 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Cinnamon",
+                0.6,
+                "g"
+              ],
+              [
+                "Splenda",
+                0.6,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.2,
+                "g"
+              ],
+              [
+                "Nutmeg",
+                0.2,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.3,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.3,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Butter extract, optional (in milk)",
+                0.05,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "218 kcal",
+              "Protein": "18.0 g",
+              "Carbohydrates": "27.8 g",
+              "Fat": "4.0 g",
+              "Fiber": "4.2 g",
+              "Sugar": "8.7 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Cinnamon",
+                1.8,
+                "g"
+              ],
+              [
+                "Splenda",
+                1.7,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.65,
+                "g"
+              ],
+              [
+                "Nutmeg",
+                0.55,
+                "g"
+              ],
+              [
+                "Maple extract (in water)",
+                0.9,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.9,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Butter extract, optional (in water)",
+                0.1,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "467 kcal",
+              "Protein": "36.2 g",
+              "Carbohydrates": "57.6 g",
+              "Fat": "10.6 g",
+              "Fiber": "11.7 g",
+              "Sugar": "3.1 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Cinnamon",
+                1.4,
+                "g"
+              ],
+              [
+                "Splenda",
+                1.3,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.5,
+                "g"
+              ],
+              [
+                "Nutmeg",
+                0.4,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.7,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.7,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Butter extract, optional (in milk)",
+                0.05,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "477 kcal",
+              "Protein": "39.4 g",
+              "Carbohydrates": "61.3 g",
+              "Fat": "8.6 g",
+              "Fiber": "9.2 g",
+              "Sugar": "19.2 g"
+            }
+          }
+        }
+      },
+      {
+        "id": "homestyle-waffle",
+        "title": "Homestyle Waffle",
+        "byBase": {
+          "standard": {
+            "additions": [
+              [
+                "Splenda",
+                0.95,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.5,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.5,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.5,
+                "g"
+              ],
+              [
+                "Butter extract (in milk)",
+                0.1,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Malted milk, optional (+12 kcal, contains barley)",
+                3,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "259 kcal",
+              "Protein": "20.3 g",
+              "Carbohydrates": "31.3 g",
+              "Fat": "5.9 g",
+              "Fiber": "6.0 g",
+              "Sugar": "1.7 g"
+            }
+          },
+          "snack-water": {
+            "additions": [
+              [
+                "Splenda",
+                0.75,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.4,
+                "g"
+              ],
+              [
+                "Maple extract (in water)",
+                0.4,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.4,
+                "g"
+              ],
+              [
+                "Butter extract (in water)",
+                0.1,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Malted milk, optional (+10 kcal, contains barley)",
+                2.4,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "206 kcal",
+              "Protein": "16.3 g",
+              "Carbohydrates": "24.7 g",
+              "Fat": "4.7 g",
+              "Fiber": "4.7 g",
+              "Sugar": "1.3 g"
+            }
+          },
+          "snack-milk": {
+            "additions": [
+              [
+                "Splenda",
+                0.6,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.3,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.3,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.3,
+                "g"
+              ],
+              [
+                "Butter extract (in milk)",
+                0.05,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Malted milk, optional (+8 kcal, contains barley)",
+                1.9,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "215 kcal",
+              "Protein": "18.0 g",
+              "Carbohydrates": "27.2 g",
+              "Fat": "3.9 g",
+              "Fiber": "3.8 g",
+              "Sugar": "8.7 g"
+            }
+          },
+          "meal-water": {
+            "additions": [
+              [
+                "Splenda",
+                1.7,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.9,
+                "g"
+              ],
+              [
+                "Maple extract (in water)",
+                0.9,
+                "g"
+              ],
+              [
+                "Vanilla extract (in water)",
+                0.9,
+                "g"
+              ],
+              [
+                "Butter extract (in water)",
+                0.2,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Malted milk, optional (+22 kcal, contains barley)",
+                5.5,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "460 kcal",
+              "Protein": "36.1 g",
+              "Carbohydrates": "55.9 g",
+              "Fat": "10.4 g",
+              "Fiber": "10.6 g",
+              "Sugar": "3.0 g"
+            }
+          },
+          "meal-milk": {
+            "additions": [
+              [
+                "Splenda",
+                1.3,
+                "g"
+              ],
+              [
+                "Extra pink salt",
+                0.7,
+                "g"
+              ],
+              [
+                "Maple extract (in milk)",
+                0.7,
+                "g"
+              ],
+              [
+                "Vanilla extract (in milk)",
+                0.7,
+                "g"
+              ],
+              [
+                "Butter extract (in milk)",
+                0.15,
+                "g"
+              ]
+            ],
+            "optionalIngredients": [
+              [
+                "Malted milk, optional (+17 kcal, contains barley)",
+                4.2,
+                "g"
+              ]
+            ],
+            "nutrition": {
+              "Calories": "472 kcal",
+              "Protein": "39.3 g",
+              "Carbohydrates": "60.0 g",
+              "Fat": "8.4 g",
+              "Fiber": "8.3 g",
+              "Sugar": "19.1 g"
+            }
+          }
+        }
+      }
+    ],
+    "steps": [
+      "Pour 240 g milk into the shaker first. Stir any extracts from the flavor pack into the milk.",
+      "Add 63.75 g base and your selected flavor pack, if using one. Shake hard for 15 seconds.",
+      "Refrigerate at least 8 hours.",
+      "Shake again and eat cold. More or less milk sets the thickness."
+    ],
+    "notes": "Choose a base and one flavor pack. Nutrition estimates are taken from the supplied recipe cards, not recalculated. Optional add-ins and extra liquid are not included unless stated. Prepare dry mixes ahead of time; add the liquid when ready to refrigerate overnight.",
+    "nutrition": {
+      "Calories": "252 kcal",
+      "Protein": "20.3 g",
+      "Carbohydrates": "30.3 g",
+      "Fat": "5.9 g",
+      "Fiber": "6.0 g",
+      "Sugar": "1.6 g"
+    },
+    "accent": "sage"
   }
 ]
