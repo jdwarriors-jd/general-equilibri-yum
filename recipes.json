@@ -539,10 +539,13 @@
       "Fruit",
       "Jelly",
       "Cocoa",
-      "Coffee"
+      "Coffee",
+      "Layered oats",
+      "Tiramisu",
+      "Decaf coffee"
     ],
     "servings": 1,
-    "description": "Two household base recipes, with mix-and-match flavor additions and toppings.",
+    "description": "Two household base recipes, with mixed or layered preparation and mix-and-match flavor additions.",
     "ingredients": [
       [
         "Oats",
@@ -699,7 +702,8 @@
         ],
         "increments": {
           "Water": 25
-        }
+        },
+        "layeredNotes": "Mix cocoa into the oats, reserving the yogurt for the top. If using PB powder, stir it into the yogurt or sprinkle over it."
       },
       {
         "id": "berry-cheesecake",
@@ -730,7 +734,8 @@
             10,
             "g"
           ]
-        ]
+        ],
+        "layeredNotes": "For the layered version, mix vanilla into the yogurt and spread the jelly over it (or between oats and yogurt). Add optional chia seeds to the oat layer and PB powder wherever desired."
       },
       {
         "id": "pumpkin-pie",
@@ -755,7 +760,8 @@
         "overrides": {
           "Water": 50
         },
-        "notes": "Use at most 50 g water."
+        "notes": "Use at most 50 g water.",
+        "layeredNotes": "Mix pumpkin and spices into the oat layer; top with yogurt. Pumpkin already adds moisture, so add only as much extra water as needed."
       },
       {
         "id": "key-lime",
@@ -809,7 +815,8 @@
         ],
         "overrides": {
           "Water": 50
-        }
+        },
+        "layeredNotes": "Mix applesauce into the oat base, layer the yogurt on top and add cinnamon if desired."
       },
       {
         "id": "banana-bread",
@@ -864,17 +871,27 @@
         "title": "Tiramisu",
         "additions": [
           [
-            "Coffee",
-            15,
-            "g"
-          ],
+            "Instant decaf coffee",
+            null,
+            "to taste"
+          ]
+        ],
+        "notes": "The earlier flavor log listed 15 g coffee and 10 g cocoa. The coffee is now specified as instant decaf; use to taste rather than assume the earlier coffee weight was instant powder. The cocoa is a topping.",
+        "toppings": [
           [
             "Cocoa powder",
             10,
             "g"
           ]
         ],
-        "notes": "Coffee form was not specified in the original notes. Adjust water to consistency."
+        "defaultPreparation": "layered",
+        "layeredSteps": [
+          "Combine oats, protein powder, any fiber powder, nut butter, syrup and the base water. Dissolve or stir the instant decaf coffee into the oat mixture; add more water gradually until the base is thick but readily stirrable.",
+          "Spread the coffee oat mixture evenly in a jar or meal-prep container.",
+          "Spoon the Greek yogurt over the coffee oats and smooth it into a distinct layer.",
+          "Dust the yogurt with cocoa powder, either now or just before serving. Cover and refrigerate overnight.",
+          "Serve cold, spooning through the coffee oats, creamy yogurt and cocoa layers."
+        ]
       },
       {
         "id": "chocolate-scented-berry",
@@ -967,7 +984,8 @@
             null,
             "splash"
           ]
-        ]
+        ],
+        "layeredNotes": "Mix cinnamon and ginger into the oat base, flavor the yogurt with the vanilla if desired, and layer it on top."
       },
       {
         "id": "thin-mint",
@@ -1015,7 +1033,8 @@
             "g"
           ]
         ],
-        "notes": "Jelly can be layered on top or stirred in."
+        "notes": "Jelly can be layered on top or stirred in.",
+        "layeredNotes": "Mix PB powder into the oat base; spoon yogurt over the oats and finish with the jelly on top."
       },
       {
         "id": "sugar-cookie",
@@ -1052,6 +1071,29 @@
           ]
         ],
         "notes": "Recorded in the August 7, 2026 recipe log; exact quantities and other additions not yet specified."
+      }
+    ],
+    "preparations": [
+      {
+        "id": "mixed",
+        "title": "Mixed",
+        "steps": [
+          "Mix the oats, protein powder, any fiber powder, and other dry ingredients in a jar or container.",
+          "Stir in the yogurt, nut butter, syrup and water until evenly combined. Mix in flavor additions as desired, or reserve toppings for serving.",
+          "Cover and refrigerate overnight.",
+          "Stir before serving and adjust the texture with a little water if needed. Add toppings if desired."
+        ]
+      },
+      {
+        "id": "layered",
+        "title": "Layered",
+        "steps": [
+          "Mix the oats, protein powder, any fiber powder and dry flavor additions in a jar. Stir in the nut butter, syrup, water and any flavor ingredients intended for the oat layer, leaving the Greek yogurt out.",
+          "Add extra water a little at a time, stirring until the oat mixture is thick but readily stirrable. The oats and protein will absorb liquid overnight; reduce extra water if using wet fruit, pumpkin or applesauce.",
+          "Spoon the Greek yogurt over the oat mixture and smooth it into a continuous layer. Add any flavor toppings on top, or reserve them for serving.",
+          "Cover and refrigerate overnight. Serve cold, spooning through the layers rather than stirring them together."
+        ],
+        "notes": "Use the regular base quantities, with additional water to reach the desired consistency. The amount of extra water varies by flavor and base; it has not been measured yet. The layers are flexible: flavored oat base, Greek yogurt, then a contrasting topping. Examples: cocoa oats with peanut butter yogurt; berry cheesecake with jelly and vanilla yogurt; PB&J with peanut butter oats and jelly over the yogurt; apple pie oats with yogurt and a cinnamon dusting."
       }
     ]
   },
